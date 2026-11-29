@@ -30,6 +30,7 @@ The AI coding agent hook detection and the Atomic Red Team test cover the same t
 
 ### 🛠️ Projects
 
+- **[sentinel-detections-as-code](https://github.com/IamIshrar/sentinel-detections-as-code)**: Microsoft Sentinel detections managed like software. YAML rules in Git, CI checks in GitHub Actions, positive and negative KQL tests in Azure Data Explorer, peer-reviewed pull requests, ARM build and an ATT&CK coverage report.
 - **[Vigil EDR](https://github.com/IamIshrar/vigil-edr)**: a lightweight Windows EDR in Python. Process, network, file, persistence and event-log telemetry, 40 MITRE ATT&CK-mapped detections, guarded response actions, and a Flask dashboard.
 
 ---
