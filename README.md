@@ -15,7 +15,7 @@ Background in malware reverse engineering and detection signatures on Microsoft'
 | Contribution | Project | Status |
 |---|---|---|
 | [ClickFix / FileFix execution via Run dialog](https://github.com/Azure/Azure-Sentinel/pull/15697) (hunting query, T1204.004) | Microsoft Azure-Sentinel | ✅ Merged |
-| [AI coding agent startup hook executing a script or download](https://github.com/Azure/Azure-Sentinel/pull/15755) (Claude Code, Gemini CLI) | Microsoft Azure-Sentinel | 🔄 In review |
+| [AI coding agent startup hook executing a script or download](https://github.com/Azure/Azure-Sentinel/pull/15755) (Claude Code, Gemini CLI) | Microsoft Azure-Sentinel | ✅ Merged |
 | [Persistence via Claude Code SessionStart hook](https://github.com/redcanaryco/atomic-red-team/pull/3511) (atomic test, T1546) | Red Canary Atomic Red Team | 🔄 In review |
 | [Agentic offensive framework tool burst](https://github.com/Azure/Azure-Sentinel/pull/15756) (ARTEX, HexStrike, PentAGI, Cairn) | Microsoft Azure-Sentinel | 🔄 In review |
 | [Process executes or compiles code after an LLM API call](https://github.com/Azure/Azure-Sentinel/pull/15759) (PROMPTSTEAL, PROMPTFLUX, HONESTCUE) | Microsoft Azure-Sentinel | 🔄 In review |
