@@ -20,7 +20,7 @@ Background in malware reverse engineering and detection signatures on Microsoft'
 | [Agentic offensive framework tool burst](https://github.com/Azure/Azure-Sentinel/pull/15756) (ARTEX, HexStrike, PentAGI, Cairn) | Microsoft Azure-Sentinel | 🔄 In review |
 | [Process executes or compiles code after an LLM API call](https://github.com/Azure/Azure-Sentinel/pull/15759) (PROMPTSTEAL, PROMPTFLUX, HONESTCUE) | Microsoft Azure-Sentinel | 🔄 In review |
 | [Copilot cross-prompt injection (XPIA) from a shared file](https://github.com/Azure/Azure-Sentinel/pull/15827) (blast radius, T1080) | Microsoft Azure-Sentinel | 🔄 In review |
-| [Copilot access to sensitivity-labelled files above user baseline](https://github.com/Azure/Azure-Sentinel/pull/15828) (T1213.002) | Microsoft Azure-Sentinel | 🔄 In review |
+| [Copilot access to sensitivity-labelled files above user baseline](https://github.com/Azure/Azure-Sentinel/pull/15828) (T1213.002) | Microsoft Azure-Sentinel | ✅ Merged |
 | [Copilot used to access data shortly after a risky sign-in](https://github.com/Azure/Azure-Sentinel/pull/15829) (T1078.004) | Microsoft Azure-Sentinel | 🔄 In review |
 | ClickFix / FileFix process-creation rule (Sigma) | detections.ai community | ✅ Published |
 
